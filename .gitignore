@@ -1,0 +1,31 @@
+# Unity
+Library/
+Temp/
+Logs/
+Build/
+Builds/
+obj/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# Package Cache (très important pour ton erreur)
+Library/PackageCache/
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Visual Studio / VS Code / Rider
+.vscode/
+.vs/
+.idea/
